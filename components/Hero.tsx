@@ -66,14 +66,7 @@ export default function Hero() {
           transition={{ delay: 0.45 }}
           className="mt-10 flex flex-wrap gap-4"
         >
-          <a
-            href="/projects"
-            className="group flex items-center gap-3 rounded-xl bg-indigo-500 px-6 py-3 font-semibold text-white transition-all duration-300 hover:-translate-y-1 hover:bg-indigo-400"
-          >
-            View Projects
-            <FaArrowRight className="transition group-hover:translate-x-1" />
-          </a>
-
+          
           <a
             href="/resume.pdf"
             target="_blank"
